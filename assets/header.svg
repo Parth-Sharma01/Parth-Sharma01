@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 220" width="100%" height="220">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#090d16"/>
+      <stop offset="50%" stop-color="#0b2533"/>
+      <stop offset="100%" stop-color="#064e3b"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="50%" stop-color="#34d399"/>
+      <stop offset="100%" stop-color="#818cf8"/>
+    </linearGradient>
+    <style>
+      .title { font: 800 42px 'Segoe UI', system-ui, -apple-system, sans-serif; fill: #f8fafc; letter-spacing: -0.5px; }
+      .sub { font: 500 17px 'Segoe UI', system-ui, -apple-system, sans-serif; fill: #94a3b8; }
+      .tag { font: 600 13px 'Consolas', 'Courier New', monospace; fill: #34d399; }
+      .pulse { animation: pulseAnim 2.4s ease-in-out infinite; transform-origin: center; }
+      .float1 { animation: floatY 4s ease-in-out infinite; }
+      .float2 { animation: floatY 4s ease-in-out 1.2s infinite; }
+      .float3 { animation: floatY 4s ease-in-out 2.4s infinite; }
+      @keyframes pulseAnim { 0%, 100% { opacity: 0.45; } 50% { opacity: 1; } }
+      @keyframes floatY { 0%, 100% { transform: translateY(0px); } 50% { transform: translateY(-7px); } }
+    </style>
+  </defs>
+
+  <rect width="900" height="220" rx="16" fill="url(#bg)"/>
+  <rect x="1.5" y="1.5" width="897" height="217" rx="15" fill="none" stroke="url(#accent)" stroke-opacity="0.35" stroke-width="1.5"/>
+
+  <!-- Subtle animated grid dots -->
+  <g fill="#38bdf8" fill-opacity="0.12">
+    <circle cx="660" cy="40" r="2"/><circle cx="700" cy="40" r="2"/><circle cx="740" cy="40" r="2"/><circle cx="780" cy="40" r="2"/><circle cx="820" cy="40" r="2"/>
+    <circle cx="660" cy="80" r="2"/><circle cx="700" cy="80" r="2"/><circle cx="740" cy="80" r="2"/><circle cx="780" cy="80" r="2"/><circle cx="820" cy="80" r="2"/>
+    <circle cx="660" cy="120" r="2"/><circle cx="700" cy="120" r="2"/><circle cx="740" cy="120" r="2"/><circle cx="780" cy="120" r="2"/><circle cx="820" cy="120" r="2"/>
+    <circle cx="660" cy="160" r="2"/><circle cx="700" cy="160" r="2"/><circle cx="740" cy="160" r="2"/><circle cx="780" cy="160" r="2"/><circle cx="820" cy="160" r="2"/>
+  </g>
+
+  <!-- Animated DNA / Neural Motif on Right -->
+  <g transform="translate(690, 28)">
+    <path d="M 20 10 C 90 40, 10 85, 80 115 C 150 145, 70 165, 110 175" fill="none" stroke="#38bdf8" stroke-width="2.5" stroke-opacity="0.7" class="pulse"/>
+    <path d="M 100 10 C 30 40, 110 85, 40 115 C -30 145, 50 165, 10 175" fill="none" stroke="#34d399" stroke-width="2.5" stroke-opacity="0.7" class="pulse"/>
+    <line x1="38" y1="32" x2="82" y2="32" stroke="#94a3b8" stroke-opacity="0.4" stroke-width="1.5"/>
+    <line x1="42" y1="62" x2="78" y2="62" stroke="#94a3b8" stroke-opacity="0.4" stroke-width="1.5"/>
+    <line x1="35" y1="95" x2="85" y2="95" stroke="#94a3b8" stroke-opacity="0.4" stroke-width="1.5"/>
+    <line x1="45" y1="130" x2="75" y2="130" stroke="#94a3b8" stroke-opacity="0.4" stroke-width="1.5"/>
+    <circle cx="38" cy="32" r="5" fill="#38bdf8" class="float1"/>
+    <circle cx="82" cy="32" r="5" fill="#34d399" class="float2"/>
+    <circle cx="35" cy="95" r="5" fill="#34d399" class="float3"/>
+    <circle cx="85" cy="95" r="5" fill="#818cf8" class="float1"/>
+    <circle cx="45" cy="130" r="4.5" fill="#38bdf8" class="float2"/>
+    <circle cx="75" cy="130" r="4.5" fill="#34d399" class="float3"/>
+  </g>
+
+  <!-- Live Status Pill -->
+  <g transform="translate(46, 38)">
+    <rect width="315" height="26" rx="13" fill="#0f172a" stroke="#34d399" stroke-opacity="0.5" stroke-width="1"/>
+    <circle cx="16" cy="13" r="4.5" fill="#34d399">
+      <animate attributeName="opacity" values="1;0.3;1" dur="1.8s" repeatCount="indefinite"/>
+    </circle>
+    <text x="30" y="17.5" class="tag">OPEN TO RESEARCH &amp; MS/PhD COLLABS</text>
+  </g>
+
+  <!-- Main Text -->
+  <text x="46" y="114" class="title">Parth Sharma</text>
+  <text x="46" y="146" class="sub">B.Tech Bioinformatics • AI &amp; Computational Biology</text>
+  <text x="46" y="174" class="sub" style="fill:#38bdf8; font-size:14.5px;">Head of R&amp;D @ Student Research Council • Shoolini University</text>
+
+  <!-- Animated bottom accent bar -->
+  <rect x="46" y="196" width="180" height="3" rx="1.5" fill="url(#accent)">
+    <animate attributeName="width" values="140;260;140" dur="4s" repeatCount="indefinite"/>
+  </rect>
+</svg>
