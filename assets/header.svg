@@ -1,71 +1,75 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 220" width="100%" height="220">
   <defs>
-    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#090d16"/>
-      <stop offset="50%" stop-color="#0b2533"/>
-      <stop offset="100%" stop-color="#064e3b"/>
-    </linearGradient>
-    <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#38bdf8"/>
-      <stop offset="50%" stop-color="#34d399"/>
-      <stop offset="100%" stop-color="#818cf8"/>
+    <radialGradient id="glow1" cx="82%" cy="45%" r="48%">
+      <stop offset="0%" stop-color="#1f6feb" stop-opacity="0.22"/>
+      <stop offset="55%" stop-color="#238636" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#0d1117" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow2" cx="15%" cy="15%" r="45%">
+      <stop offset="0%" stop-color="#d29922" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#0d1117" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="lineGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#58a6ff" stop-opacity="0.9"/>
+      <stop offset="50%" stop-color="#3fb950" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#d29922" stop-opacity="0.9"/>
     </linearGradient>
     <style>
-      .title { font: 800 42px 'Segoe UI', system-ui, -apple-system, sans-serif; fill: #f8fafc; letter-spacing: -0.5px; }
-      .sub { font: 500 17px 'Segoe UI', system-ui, -apple-system, sans-serif; fill: #94a3b8; }
-      .tag { font: 600 13px 'Consolas', 'Courier New', monospace; fill: #34d399; }
-      .pulse { animation: pulseAnim 2.4s ease-in-out infinite; transform-origin: center; }
-      .float1 { animation: floatY 4s ease-in-out infinite; }
-      .float2 { animation: floatY 4s ease-in-out 1.2s infinite; }
-      .float3 { animation: floatY 4s ease-in-out 2.4s infinite; }
-      @keyframes pulseAnim { 0%, 100% { opacity: 0.45; } 50% { opacity: 1; } }
-      @keyframes floatY { 0%, 100% { transform: translateY(0px); } 50% { transform: translateY(-7px); } }
+      .name { font: 700 44px -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; fill: #f0f6fc; letter-spacing: -0.8px; }
+      .role { font: 500 17px -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; fill: #c9d1d9; }
+      .meta { font: 500 13.5px 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace; fill: #8b949e; }
+      .pill { font: 600 11.5px 'SFMono-Regular', Consolas, monospace; fill: #3fb950; letter-spacing: 0.6px; }
+      .coord { font: 500 11px 'SFMono-Regular', Consolas, monospace; fill: #6e7681; }
+      .orbitSlow { animation: spin 32s linear infinite; transform-origin: 735px 110px; }
+      .orbitRev { animation: spinRev 22s linear infinite; transform-origin: 735px 110px; }
+      @keyframes spin { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
+      @keyframes spinRev { from { transform: rotate(360deg); } to { transform: rotate(0deg); } }
     </style>
   </defs>
 
-  <rect width="900" height="220" rx="16" fill="url(#bg)"/>
-  <rect x="1.5" y="1.5" width="897" height="217" rx="15" fill="none" stroke="url(#accent)" stroke-opacity="0.35" stroke-width="1.5"/>
+  <!-- Native GitHub Dark Canvas -->
+  <rect width="900" height="220" rx="14" fill="#0d1117"/>
+  <rect width="900" height="220" rx="14" fill="url(#glow1)"/>
+  <rect width="900" height="220" rx="14" fill="url(#glow2)"/>
+  <rect x="0.75" y="0.75" width="898.5" height="218.5" rx="13.5" fill="none" stroke="#30363d" stroke-width="1.5"/>
 
-  <!-- Subtle animated grid dots -->
-  <g fill="#38bdf8" fill-opacity="0.12">
-    <circle cx="660" cy="40" r="2"/><circle cx="700" cy="40" r="2"/><circle cx="740" cy="40" r="2"/><circle cx="780" cy="40" r="2"/><circle cx="820" cy="40" r="2"/>
-    <circle cx="660" cy="80" r="2"/><circle cx="700" cy="80" r="2"/><circle cx="740" cy="80" r="2"/><circle cx="780" cy="80" r="2"/><circle cx="820" cy="80" r="2"/>
-    <circle cx="660" cy="120" r="2"/><circle cx="700" cy="120" r="2"/><circle cx="740" cy="120" r="2"/><circle cx="780" cy="120" r="2"/><circle cx="820" cy="120" r="2"/>
-    <circle cx="660" cy="160" r="2"/><circle cx="700" cy="160" r="2"/><circle cx="740" cy="160" r="2"/><circle cx="780" cy="160" r="2"/><circle cx="820" cy="160" r="2"/>
+  <!-- Minimalist Architectural Orbital Lattice on Right -->
+  <g opacity="0.9">
+    <circle cx="735" cy="110" r="76" fill="none" stroke="#30363d" stroke-width="1" stroke-dasharray="3 5"/>
+    <circle cx="735" cy="110" r="52" fill="none" stroke="#58a6ff" stroke-opacity="0.28" stroke-width="1.2"/>
+    <circle cx="735" cy="110" r="24" fill="none" stroke="#3fb950" stroke-opacity="0.35" stroke-width="1.2"/>
+
+    <g class="orbitSlow">
+      <ellipse cx="735" cy="110" rx="74" ry="26" fill="none" stroke="#58a6ff" stroke-opacity="0.35" stroke-width="1.2" transform="rotate(-24 735 110)"/>
+      <circle cx="803" cy="80" r="4" fill="#58a6ff"/>
+      <circle cx="667" cy="140" r="3" fill="#d29922"/>
+    </g>
+
+    <g class="orbitRev">
+      <ellipse cx="735" cy="110" rx="74" ry="26" fill="none" stroke="#3fb950" stroke-opacity="0.32" stroke-width="1.2" transform="rotate(32 735 110)"/>
+      <circle cx="798" cy="148" r="3.5" fill="#3fb950"/>
+    </g>
+
+    <circle cx="735" cy="110" r="5" fill="#f0f6fc"/>
+    <text x="735" y="203" text-anchor="middle" class="coord">BIOINFORMATICS • AI • R&amp;D</text>
   </g>
 
-  <!-- Animated DNA / Neural Motif on Right -->
-  <g transform="translate(690, 28)">
-    <path d="M 20 10 C 90 40, 10 85, 80 115 C 150 145, 70 165, 110 175" fill="none" stroke="#38bdf8" stroke-width="2.5" stroke-opacity="0.7" class="pulse"/>
-    <path d="M 100 10 C 30 40, 110 85, 40 115 C -30 145, 50 165, 10 175" fill="none" stroke="#34d399" stroke-width="2.5" stroke-opacity="0.7" class="pulse"/>
-    <line x1="38" y1="32" x2="82" y2="32" stroke="#94a3b8" stroke-opacity="0.4" stroke-width="1.5"/>
-    <line x1="42" y1="62" x2="78" y2="62" stroke="#94a3b8" stroke-opacity="0.4" stroke-width="1.5"/>
-    <line x1="35" y1="95" x2="85" y2="95" stroke="#94a3b8" stroke-opacity="0.4" stroke-width="1.5"/>
-    <line x1="45" y1="130" x2="75" y2="130" stroke="#94a3b8" stroke-opacity="0.4" stroke-width="1.5"/>
-    <circle cx="38" cy="32" r="5" fill="#38bdf8" class="float1"/>
-    <circle cx="82" cy="32" r="5" fill="#34d399" class="float2"/>
-    <circle cx="35" cy="95" r="5" fill="#34d399" class="float3"/>
-    <circle cx="85" cy="95" r="5" fill="#818cf8" class="float1"/>
-    <circle cx="45" cy="130" r="4.5" fill="#38bdf8" class="float2"/>
-    <circle cx="75" cy="130" r="4.5" fill="#34d399" class="float3"/>
-  </g>
-
-  <!-- Live Status Pill -->
-  <g transform="translate(46, 38)">
-    <rect width="315" height="26" rx="13" fill="#0f172a" stroke="#34d399" stroke-opacity="0.5" stroke-width="1"/>
-    <circle cx="16" cy="13" r="4.5" fill="#34d399">
-      <animate attributeName="opacity" values="1;0.3;1" dur="1.8s" repeatCount="indefinite"/>
+  <!-- Status Pill -->
+  <g transform="translate(42, 34)">
+    <rect width="292" height="24" rx="12" fill="#161b22" stroke="#30363d" stroke-width="1"/>
+    <circle cx="15" cy="12" r="4" fill="#3fb950">
+      <animate attributeName="opacity" values="1;0.35;1" dur="2.2s" repeatCount="indefinite"/>
     </circle>
-    <text x="30" y="17.5" class="tag">OPEN TO RESEARCH &amp; MS/PhD COLLABS</text>
+    <text x="27" y="16" class="pill">OPEN TO RESEARCH &amp; MS/PhD COLLABS</text>
   </g>
 
-  <!-- Main Text -->
-  <text x="46" y="114" class="title">Parth Sharma</text>
-  <text x="46" y="146" class="sub">B.Tech Bioinformatics • AI &amp; Computational Biology</text>
-  <text x="46" y="174" class="sub" style="fill:#38bdf8; font-size:14.5px;">Head of R&amp;D @ Student Research Council • Shoolini University</text>
+  <!-- Editorial Typography -->
+  <text x="42" y="108" class="name">Parth Sharma</text>
+  <text x="42" y="138" class="role">B.Tech Bioinformatics  •  Shoolini University</text>
+  <text x="42" y="166" class="meta">Head of R&amp;D @ Student Research Council  |  Himachal Pradesh, India</text>
 
-  <!-- Animated bottom accent bar -->
-  <rect x="46" y="196" width="180" height="3" rx="1.5" fill="url(#accent)">
-    <animate attributeName="width" values="140;260;140" dur="4s" repeatCount="indefinite"/>
+  <!-- Subtle Hairline Accent -->
+  <rect x="42" y="186" width="160" height="2.5" rx="1.25" fill="url(#lineGrad)">
+    <animate attributeName="width" values="120;240;120" dur="5s" repeatCount="indefinite"/>
   </rect>
 </svg>
