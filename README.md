@@ -1,17 +1,7 @@
 <div align="center">
 
-<!-- Animated Waving Header -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:065f46,100:0ea5e9&height=210&section=header&text=Parth%20Sharma&fontSize=52&fontColor=ffffff&animation=fadeIn&desc=B.Tech%20Bioinformatics%20%7C%20AI%20%26%20Drug%20Discovery%20Researcher&descAlignY=68&descSize=18" width="100%" />
-
-<!-- Animated Typing Subtitle -->
-<a href="https://github.com/Parth-Sharma01">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3200&pause=900&color=38BDF8&center=true&vCenter=true&width=740&lines=B.Tech+Bioinformatics+%40+Shoolini+University+(2025%E2%80%932029);Head+of+R%26D+%40+Student+Research+Council;Drug+Discovery+ML+%E2%80%A2+AMR+%E2%80%A2+Genomics+%E2%80%A2+Conformal+AI;1st+Place+Protosphere+'26+%E2%80%A2+Published+Researcher" alt="Typing SVG" />
-</a>
-
-<br/>
-
-<!-- Status Pill -->
-![Status](https://img.shields.io/badge/Status-Open_to_Research_Internships_%26_MS%2FPhD_Collaborations-10B981?style=for-the-badge&logo=googlescholar&logoColor=white)
+<!-- Custom Animated Header (hosted in-repo, 100% reliable) -->
+<img src="./assets/header.svg" width="100%" alt="Parth Sharma - B.Tech Bioinformatics" />
 
 <br/>
 
@@ -30,50 +20,23 @@
 
 ### 🧬 About Me
 
-I am a **B.Tech Bioinformatics** undergraduate at **Shoolini University** (2025–2029) and **Head of R&D** (previously Head of IT) at the **Student Research Council**. My research focuses on **Explainable Machine Learning, Cheminformatics, and Computational Biology**—building reproducible models for drug discovery, antimicrobial resistance (AMR), and genomic sequence analysis.
+I am a **B.Tech Bioinformatics** undergraduate at **Shoolini University** (2025–2029) and **Head of R&D** (previously Head of IT) at the **Student Research Council**. My work bridges **Computational Biology, Machine Learning, and Full-Stack Scientific Tools**—turning complex biological and health data into clean, reproducible software.
 
-- 📄 **Published Research (Sep 2026):** Co-authored *"Micro and Macro-Plastic Contamination Analysis and Detection in Water Bodies"* (25 pages, with IISPPR; UNEP, NOAA, OECD & AOMI datasets).
-- 🧪 **Active Manuscripts:** Paired JAK1/JAK2/TYK2 selectivity & conformal uncertainty (*JCAMD*) · Explainable ML for *Acinetobacter baumannii* antibacterial prioritization (*Current Microbiology*).
-- 🏆 **Awards:** **1st Place** Protosphere 2026 (*MindSphere*) · **1st Prize** Biotech Venture Competition, Biotech Fest 2K26 (*Pathogen Shield*) · **2nd Runner-Up** SCOPE-X (2025).
-- 📍 **Location:** Himachal Pradesh, India
+- 📄 **Published Work (Sep 2026):** Co-authored a 25-page research paper on environmental contamination analytics (*IISPPR*; UNEP, NOAA, OECD & AOMI datasets).
+- 🔒 **Ongoing R&D:** Conducting confidential & peer-review-stage research in **Explainable Drug Discovery ML**, **Antimicrobial Resistance (AMR)**, and **Bioinformatics Surveillance** *(details available upon request for academic/research collaborations)*.
+- 🏆 **Recognition:** **1st Place** at Protosphere 2026 (*MindSphere*) · **1st Prize** at Biotech Fest 2K26 · **2nd Runner-Up** at SCOPE-X.
 
 ---
 
-### 🌟 Flagship Research & Engineering Work
+### 🌟 Selected Public Projects
 
-| Project | Focus & Impact | Links |
+| Project | Highlights | Links |
 | :--- | :--- | :--- |
-| **JAK Selectivity Cliffs** | Paired JAK1/JAK2/TYK2 selectivity modeling, conformal uncertainty under domain shift & MMPA activity cliffs (*JCAMD manuscript*) | [GitHub](https://github.com/Parth-Sharma01/jak-selectivity-cliffs) |
-| ***A. baumannii* AMR ML** | Explainable & trustworthy ML for early-discovery antibacterial prioritization (*Current Microbiology*) | [GitHub](https://github.com/Parth-Sharma01/abaumannii-amr-ml) |
-| **DNA Sequence Analyzer** | FASTA parsing, GC content, ORF detection, codon usage, RNA transcription, protein translation & TXT/PDF reports | [Live App](https://dnasequenceanalysis.netlify.app) · [GitHub](https://github.com/Parth-Sharma01/dna-sequence-explorer) |
+| **DNA Sequence Analyzer** | Web-based FASTA parser with GC content, ORF detection, codon usage, RNA transcription, protein translation & TXT/PDF export | [Live App](https://dnasequenceanalysis.netlify.app) · [GitHub](https://github.com/Parth-Sharma01/dna-sequence-explorer) |
 | **MindSphere** | **1st Place at Protosphere 2026** — AI-driven mental-wellness platform | [GitHub](https://github.com/Parth-Sharma01/mind-sphere-journey) |
-
-<details>
-<summary><b>📂 View All 13+ Research, Bioinformatics & AI Repositories</b></summary>
-<br/>
-
-| Project | Focus | Links |
-| :--- | :--- | :--- |
-| **Salmonella AMR Shift** | Antimicrobial resistance modeling under distribution shift | [GitHub](https://github.com/Parth-Sharma01/salmonella-amr-distribution-shift) |
-| **NeuroViro Fusion Audit** | Computational virology & multimodal audit pipeline | [GitHub](https://github.com/Parth-Sharma01/NeuroViro-Fusion-Audit) |
+| **Budget Assistant AI** | AI-powered budget tracking, expense categorization, Financial Health Score & PDF export | [Live App](https://budget-assistant-ai.netlify.app) |
 | **Open Soybean Genetics KB** | Open-source plant genetics & genomics knowledgebase | [GitHub](https://github.com/Parth-Sharma01/open-soybean-genetics-kb) |
-| **Genolytica Scientific Intelligence** | Scientific intelligence & genomics analytics platform | [GitHub](https://github.com/Parth-Sharma01/genolytica-scientific-intelligence) |
-| **PhylogenX Research Platform** | Phylogenetics & evolutionary sequence research platform | [GitHub](https://github.com/Parth-Sharma01/phylogenx-research-platform) |
-| **Genome Shield** | Early-pathogen surveillance & genomic insights (*Biotech Fest 2K26 Winner*) | [Interactive](https://github.com/Parth-Sharma01/genome-shield-interactive) · [Insights](https://github.com/Parth-Sharma01/genome-shield-insights) |
-| **Parth Sharma Labs** | Central bioinformatics & AI research lab showcase | [GitHub](https://github.com/Parth-Sharma01/parth-sharma-labs) |
-| **Budget Assistant AI** | AI budget tracking, Financial Health Score & PDF export | [Live App](https://budget-assistant-ai.netlify.app) |
 | **PathoLens** | AI-assisted pathology & diagnostic visualization | [GitHub](https://github.com/Parth-Sharma01/patholens) |
-| **Cancer Prediction** | ML notebook for oncology classification & biomarker analysis | [GitHub](https://github.com/Parth-Sharma01/Parth-Sharma) |
-| **CurioMinds** | Interactive AI learning & knowledge exploration app | [GitHub](https://github.com/Parth-Sharma01/CurioMinds) |
-| **Brain Spark & Brain Fog** | Cognitive wellness & brain-fog assessment web apps | [Brain Spark](https://github.com/Parth-Sharma01/brain-spark-bright) · [Brain Fog](https://github.com/Parth-Sharma01/Brain-Fog) |
-
-</details>
-
----
-
-### 💼 Experience & Certifications
-- **Internships:** Python Developer Intern (*Codec Technologies India*) · Research Intern (*IISPPR*) · Finance Research Analyst Intern (*Edify Equity*) · Social Media Marketing Intern (*MoneyChoice Capital*) · Python Intern (*YBI Foundation*) · Research Intern (*E-Cell GEC Vaishali*)
-- **Certifications:** *Fundamental Neuroscience for Neuroimaging* (Johns Hopkins, Coursera) · *Fundamentals of Bioinformatics* (Reliance Foundation) · *GLP Workshop* (PGIMER) · *Deloitte Data Analytics* (Forage) · *SQL* (GeeksforGeeks) · *Generative AI* (PW Skills, HiGen Labs) · *Data Science & Analytics* (HP LIFE)
 
 ---
 
@@ -96,16 +59,13 @@ I am a **B.Tech Bioinformatics** undergraduate at **Shoolini University** (2025�
 
 ---
 
-### 📊 GitHub Overview & Contribution Streak
+### 📊 Profile Overview
 
 <div align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Parth-Sharma01&theme=tokyonight" width="95%" alt="Profile Details" />
-  <br/><br/>
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Parth-Sharma01&theme=tokyonight" height="175" alt="GitHub Stats" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Parth-Sharma01&theme=tokyonight" height="175" alt="Repos Per Language" />
-  <br/><br/>
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Parth-Sharma01&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+  <img src="./assets/overview.svg" width="100%" alt="Profile Overview" />
 </div>
 
-<!-- Animated Waving Footer -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0ea5e9,50:065f46,100:0f172a&height=110&section=footer" width="100%" />
+<br/>
+
+<!-- Custom Animated Footer -->
+<img src="./assets/footer.svg" width="100%" alt="Footer Wave" />
