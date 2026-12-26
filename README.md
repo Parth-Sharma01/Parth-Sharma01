@@ -5,8 +5,13 @@
 
 <!-- Animated Typing Subtitle -->
 <a href="https://github.com/Parth-Sharma01">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3200&pause=900&color=38BDF8&center=true&vCenter=true&width=720&lines=B.Tech+Bioinformatics+%40+Shoolini+University+(2025%E2%80%932029);Head+of+R%26D+%40+Student+Research+Council;Drug+Discovery+ML+%E2%80%A2+AMR+%E2%80%A2+Genomics+%E2%80%A2+Conformal+AI;1st+Place+Protosphere+'26+%E2%80%A2+Published+Researcher" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3200&pause=900&color=38BDF8&center=true&vCenter=true&width=740&lines=B.Tech+Bioinformatics+%40+Shoolini+University+(2025%E2%80%932029);Head+of+R%26D+%40+Student+Research+Council;Drug+Discovery+ML+%E2%80%A2+AMR+%E2%80%A2+Genomics+%E2%80%A2+Conformal+AI;1st+Place+Protosphere+'26+%E2%80%A2+Published+Researcher" alt="Typing SVG" />
 </a>
+
+<br/>
+
+<!-- Status Pill -->
+![Status](https://img.shields.io/badge/Status-Open_to_Research_Internships_%26_MS%2FPhD_Collaborations-10B981?style=for-the-badge&logo=googlescholar&logoColor=white)
 
 <br/>
 
@@ -23,61 +28,52 @@
 
 ---
 
-<table>
-  <tr>
-    <td width="160" align="center" valign="top">
-      <img src="https://avatars.githubusercontent.com/u/78356332?v=4" width="135" style="border-radius: 50%;" alt="Parth Sharma" />
-      <br/>
-      <sub><b>Parth Sharma</b></sub>
-      <br/>
-      <sub><i>Himachal Pradesh, India</i></sub>
-    </td>
-    <td valign="top">
-      <h3>🧬 About Me & Current Status</h3>
-      <ul>
-        <li>🎓 <b>Education:</b> <b>B.Tech in Bioinformatics</b>, Shoolini University (2025–2029)</li>
-        <li>🔬 <b>Current Role:</b> <b>Head of R&D</b> (previously Head of IT) at <b>Student Research Council</b>, Shoolini University</li>
-        <li>📌 <b>Current Status:</b> Building reproducible <b>Drug Discovery ML</b>, <b>AMR prioritization</b>, and <b>Genomic AI</b> pipelines; preparing for <b>Research Internships</b> & <b>Fully Funded MS/PhD</b> programs</li>
-        <li>📄 <b>Published Paper (Sep 2026):</b> <i>"Micro and Macro-Plastic Contamination Analysis and Detection in Water Bodies"</i> (25 pages, co-authored with IISPPR; UNEP, NOAA, OECD & AOMI datasets)</li>
-        <li>🏆 <b>Honors:</b> <b>1st Place</b> Protosphere 2026 (<i>MindSphere</i>) · <b>1st Prize</b> Biotech Venture Competition, Biotech Fest 2K26 (<i>Pathogen Shield</i>) · <b>2nd Runner-Up</b> SCOPE-X</li>
-      </ul>
-    </td>
-  </tr>
-</table>
+### 🧬 About Me
+
+I am a **B.Tech Bioinformatics** undergraduate at **Shoolini University** (2025–2029) and **Head of R&D** (previously Head of IT) at the **Student Research Council**. My research focuses on **Explainable Machine Learning, Cheminformatics, and Computational Biology**—building reproducible models for drug discovery, antimicrobial resistance (AMR), and genomic sequence analysis.
+
+- 📄 **Published Research (Sep 2026):** Co-authored *"Micro and Macro-Plastic Contamination Analysis and Detection in Water Bodies"* (25 pages, with IISPPR; UNEP, NOAA, OECD & AOMI datasets).
+- 🧪 **Active Manuscripts:** Paired JAK1/JAK2/TYK2 selectivity & conformal uncertainty (*JCAMD*) · Explainable ML for *Acinetobacter baumannii* antibacterial prioritization (*Current Microbiology*).
+- 🏆 **Awards:** **1st Place** Protosphere 2026 (*MindSphere*) · **1st Prize** Biotech Venture Competition, Biotech Fest 2K26 (*Pathogen Shield*) · **2nd Runner-Up** SCOPE-X (2025).
+- 📍 **Location:** Himachal Pradesh, India
 
 ---
 
-### 🚀 Featured Research, Bioinformatics & AI Projects
+### 🌟 Flagship Research & Engineering Work
 
-#### 🔬 Computational Biology, Drug Discovery & Genomics
-| Project | Description & Impact | Links |
+| Project | Focus & Impact | Links |
 | :--- | :--- | :--- |
-| **JAK Selectivity Cliffs** | Paired JAK1/JAK2/TYK2 selectivity modeling, conformal uncertainty under domain shift & MMPA activity cliffs (*JCAMD manuscript*) | [GitHub Repo](https://github.com/Parth-Sharma01/jak-selectivity-cliffs) |
-| ***A. baumannii* AMR ML** | Explainable & trustworthy ML for early-discovery antibacterial prioritization (*Current Microbiology*) | [GitHub Repo](https://github.com/Parth-Sharma01/abaumannii-amr-ml) |
-| **Salmonella AMR Shift** | Antimicrobial resistance modeling under distribution shift | [GitHub Repo](https://github.com/Parth-Sharma01/salmonella-amr-distribution-shift) |
-| **NeuroViro Fusion Audit** | Computational virology & multimodal audit pipeline | [GitHub Repo](https://github.com/Parth-Sharma01/NeuroViro-Fusion-Audit) |
-| **DNA Sequence Analyzer** | FASTA input, GC content, ORF detection, codon usage, RNA transcription, protein translation & TXT/PDF reports | [Live App](https://dnasequenceanalysis.netlify.app) · [GitHub Repo](https://github.com/Parth-Sharma01/dna-sequence-explorer) |
-| **Open Soybean Genetics KB** | Open-source plant genetics & genomics knowledgebase | [GitHub Repo](https://github.com/Parth-Sharma01/open-soybean-genetics-kb) |
-| **Genolytica Scientific Intelligence** | Scientific intelligence & genomics analytics platform | [GitHub Repo](https://github.com/Parth-Sharma01/genolytica-scientific-intelligence) |
-| **PhylogenX Research Platform** | Phylogenetics & evolutionary sequence research platform | [GitHub Repo](https://github.com/Parth-Sharma01/phylogenx-research-platform) |
+| **JAK Selectivity Cliffs** | Paired JAK1/JAK2/TYK2 selectivity modeling, conformal uncertainty under domain shift & MMPA activity cliffs (*JCAMD manuscript*) | [GitHub](https://github.com/Parth-Sharma01/jak-selectivity-cliffs) |
+| ***A. baumannii* AMR ML** | Explainable & trustworthy ML for early-discovery antibacterial prioritization (*Current Microbiology*) | [GitHub](https://github.com/Parth-Sharma01/abaumannii-amr-ml) |
+| **DNA Sequence Analyzer** | FASTA parsing, GC content, ORF detection, codon usage, RNA transcription, protein translation & TXT/PDF reports | [Live App](https://dnasequenceanalysis.netlify.app) · [GitHub](https://github.com/Parth-Sharma01/dna-sequence-explorer) |
+| **MindSphere** | **1st Place at Protosphere 2026** — AI-driven mental-wellness platform | [GitHub](https://github.com/Parth-Sharma01/mind-sphere-journey) |
+
+<details>
+<summary><b>📂 View All 13+ Research, Bioinformatics & AI Repositories</b></summary>
+<br/>
+
+| Project | Focus | Links |
+| :--- | :--- | :--- |
+| **Salmonella AMR Shift** | Antimicrobial resistance modeling under distribution shift | [GitHub](https://github.com/Parth-Sharma01/salmonella-amr-distribution-shift) |
+| **NeuroViro Fusion Audit** | Computational virology & multimodal audit pipeline | [GitHub](https://github.com/Parth-Sharma01/NeuroViro-Fusion-Audit) |
+| **Open Soybean Genetics KB** | Open-source plant genetics & genomics knowledgebase | [GitHub](https://github.com/Parth-Sharma01/open-soybean-genetics-kb) |
+| **Genolytica Scientific Intelligence** | Scientific intelligence & genomics analytics platform | [GitHub](https://github.com/Parth-Sharma01/genolytica-scientific-intelligence) |
+| **PhylogenX Research Platform** | Phylogenetics & evolutionary sequence research platform | [GitHub](https://github.com/Parth-Sharma01/phylogenx-research-platform) |
 | **Genome Shield** | Early-pathogen surveillance & genomic insights (*Biotech Fest 2K26 Winner*) | [Interactive](https://github.com/Parth-Sharma01/genome-shield-interactive) · [Insights](https://github.com/Parth-Sharma01/genome-shield-insights) |
-| **Parth Sharma Labs** | Central bioinformatics & AI research lab showcase | [GitHub Repo](https://github.com/Parth-Sharma01/parth-sharma-labs) |
-
-#### 💡 AI Applications, HealthTech & Data Science
-| Project | Description & Impact | Links |
-| :--- | :--- | :--- |
-| **MindSphere** | **1st Place at Protosphere 2026** — AI-driven mental-wellness platform | [GitHub Repo](https://github.com/Parth-Sharma01/mind-sphere-journey) |
-| **Budget Assistant AI** | AI budget tracking, expense categorization, Financial Health Score & PDF export | [Live App](https://budget-assistant-ai.netlify.app) |
-| **PathoLens** | AI-assisted pathology & diagnostic visualization | [GitHub Repo](https://github.com/Parth-Sharma01/patholens) |
-| **Cancer Prediction** | ML notebook for oncology classification & biomarker analysis | [GitHub Repo](https://github.com/Parth-Sharma01/Parth-Sharma) |
-| **CurioMinds** | Interactive AI learning & knowledge exploration app | [GitHub Repo](https://github.com/Parth-Sharma01/CurioMinds) |
+| **Parth Sharma Labs** | Central bioinformatics & AI research lab showcase | [GitHub](https://github.com/Parth-Sharma01/parth-sharma-labs) |
+| **Budget Assistant AI** | AI budget tracking, Financial Health Score & PDF export | [Live App](https://budget-assistant-ai.netlify.app) |
+| **PathoLens** | AI-assisted pathology & diagnostic visualization | [GitHub](https://github.com/Parth-Sharma01/patholens) |
+| **Cancer Prediction** | ML notebook for oncology classification & biomarker analysis | [GitHub](https://github.com/Parth-Sharma01/Parth-Sharma) |
+| **CurioMinds** | Interactive AI learning & knowledge exploration app | [GitHub](https://github.com/Parth-Sharma01/CurioMinds) |
 | **Brain Spark & Brain Fog** | Cognitive wellness & brain-fog assessment web apps | [Brain Spark](https://github.com/Parth-Sharma01/brain-spark-bright) · [Brain Fog](https://github.com/Parth-Sharma01/Brain-Fog) |
+
+</details>
 
 ---
 
 ### 💼 Experience & Certifications
 - **Internships:** Python Developer Intern (*Codec Technologies India*) · Research Intern (*IISPPR*) · Finance Research Analyst Intern (*Edify Equity*) · Social Media Marketing Intern (*MoneyChoice Capital*) · Python Intern (*YBI Foundation*) · Research Intern (*E-Cell GEC Vaishali*)
-- **Key Certifications:** *Fundamental Neuroscience for Neuroimaging* (Johns Hopkins, Coursera) · *Fundamentals of Bioinformatics* (Reliance Foundation) · *GLP Workshop* (PGIMER) · *Deloitte Data Analytics* (Forage) · *SQL* (GeeksforGeeks) · *Generative AI* (PW Skills, HiGen Labs) · *Data Science & Analytics* (HP LIFE)
+- **Certifications:** *Fundamental Neuroscience for Neuroimaging* (Johns Hopkins, Coursera) · *Fundamentals of Bioinformatics* (Reliance Foundation) · *GLP Workshop* (PGIMER) · *Deloitte Data Analytics* (Forage) · *SQL* (GeeksforGeeks) · *Generative AI* (PW Skills, HiGen Labs) · *Data Science & Analytics* (HP LIFE)
 
 ---
 
